@@ -8,6 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Skill structure validation: `scripts/validate-skills.py` checks every
+  `skills/*/SKILL.md` for the required sections (title, preconditions,
+  evidence rule, numbered steps, output format) and runs in CI (2026-11-30).
 - GitHub Pages site at `docs/index.html` (2026-11-30).
 - Merged the former `seo-agent-kit` repository into `seo-agent-tools`: 8 agent
   skills, the BotView Python auditor, and `CONTRIBUTING` + `CODE_OF_CONDUCT`
