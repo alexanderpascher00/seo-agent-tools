@@ -23,6 +23,14 @@ jobs:
           python3 -m json.tool botview-smoke.json > /dev/null
           echo "BotView smoke test passed (exit 0, valid JSON)."
 
+  skills-check:
+    name: Skill format check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate SKILL.md structure
+        run: python3 scripts/validate-skills.py
+
   typescript:
     name: Typecheck + tests (tools/)
     runs-on: ubuntu-latest
